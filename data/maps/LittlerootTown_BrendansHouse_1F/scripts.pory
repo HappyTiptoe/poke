@@ -1,0 +1,6 @@
+script LittlerootTown_BrendansHouse_1F_EventScript_Test {
+  lockall
+  faceplayer
+  msgbox(format("Wow this fucking works!!!!! :-)"))
+  releaseall
+}
