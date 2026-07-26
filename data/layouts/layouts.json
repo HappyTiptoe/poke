@@ -4420,6 +4420,16 @@
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/LegendaryCorner/border.bin",
       "blockdata_filepath": "data/layouts/LegendaryCorner/map.bin"
+    },
+    {
+      "id": "LAYOUT_TOWN1",
+      "name": "Town1_Layout",
+      "width": 44,
+      "height": 34,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mauville",
+      "border_filepath": "data/layouts/Town1/border.bin",
+      "blockdata_filepath": "data/layouts/Town1/map.bin"
     }
   ]
 }

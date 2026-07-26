@@ -131,6 +131,18 @@
       "map": "MAP_BATTLE_FRONTIER_OUTSIDE_EAST",
       "x": 3,
       "y": 52
+    },
+    {
+      "id": "HEAL_LOCATION_SSTIDAL_LOWER_DECK",
+      "map": "MAP_SS_TIDAL_LOWER_DECK",
+      "x": 15,
+      "y": 11
+    },
+    {
+      "id": "HEAL_LOCATION_SSTIDAL_LOWER_DECK_2",
+      "map": "MAP_SS_TIDAL_LOWER_DECK",
+      "x": 15,
+      "y": 12
     }
   ]
 }
